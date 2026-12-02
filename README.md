@@ -26,7 +26,7 @@
 
 <br/>
 
-<!-- IMPACTO EN CIFRAS (REEMPLAZA LAS GRÁFICAS ROTAS) -->
+<!-- IMPACTO EN CIFRAS -->
 <div align="center">
 
 | `+3 años` | `6+ sistemas` | `3 sectores` | `+1,000 horas` |
@@ -68,13 +68,102 @@
 
 ## 🚀 Sistemas Destacados en Producción
 
-| Proyecto | Reto resuelto e impacto | Tecnologías | Enlace |
-| :--- | :--- | :--- | :---: |
-| **Gestión de Indicadores CBC & MOA**<br/>*UNASAM* | Digitalización integral del seguimiento de Condiciones Básicas de Calidad, trazabilidad documental para auditorías y módulo centralizado de MOA. | `Laravel` `Angular` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
-| **Plataforma Administrativa**<br/>*JASS Miraflores* | Sistema desarrollado desde cero para padrón de socios, control de pagos y emisión de recibos, ordenando la operación y agilizando la atención. | `Laravel` `React` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
-| **Reingeniería de Plataforma Web**<br/>*DRTC* | Sustitución de un sistema obsoleto y lento por una nueva arquitectura con base de datos normalizada sin duplicidad e interfaz institucional. | `Java` `Angular` `SQL Server` | [Portafolio](https://brayanrubina.vercel.app) |
-| **Modelo Predictivo Académico**<br/>*OGE — UNASAM* | Modelo de IA que predice semestralmente cursos con mayor probabilidad de desaprobación, junto con la optimización del sistema institucional. | `IA Predictiva` `Laravel` `SQL Server` | [Portafolio](https://brayanrubina.vercel.app) |
-| **Sistema Empresarial**<br/>*ICYA* | Centralización operativa desde cero sobre una base de datos normalizada que elimina registros duplicados y simplifica el trabajo diario. | `Laravel` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
+<table>
+  <thead>
+    <tr>
+      <th width="25%" align="left">Proyecto</th>
+      <th width="42%" align="left">Reto resuelto e impacto</th>
+      <th width="24%" align="left">Tecnologías</th>
+      <th width="9%" align="center">Enlace</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle">
+        <strong>Gestión de Indicadores CBC &amp; MOA</strong><br/>
+        <em>UNASAM</em>
+      </td>
+      <td valign="middle">
+        Digitalización integral del seguimiento de Condiciones Básicas de Calidad, trazabilidad documental para auditorías y módulo centralizado de MOA.
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=F43F5E" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Angular-0F172A?style=flat-square&logo=angular&logoColor=EF4444" alt="Angular" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://brayanrubina.vercel.app" target="_blank">Ver</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <strong>Plataforma Administrativa</strong><br/>
+        <em>JASS Miraflores</em>
+      </td>
+      <td valign="middle">
+        Sistema desarrollado desde cero para padrón de socios, control de pagos y emisión de recibos, ordenando la operación y agilizando la atención.
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=F43F5E" alt="Laravel" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://brayanrubina.vercel.app" target="_blank">Ver</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <strong>Reingeniería de Plataforma Web</strong><br/>
+        <em>DRTC</em>
+      </td>
+      <td valign="middle">
+        Sustitución de un sistema obsoleto y lento por una nueva arquitectura con base de datos normalizada sin duplicidad e interfaz institucional.
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F59E0B" alt="Java" />
+        <img src="https://img.shields.io/badge/Angular-0F172A?style=flat-square&logo=angular&logoColor=EF4444" alt="Angular" />
+        <img src="https://img.shields.io/badge/SQL_Server-0F172A?style=flat-square" alt="SQL Server" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://brayanrubina.vercel.app" target="_blank">Ver</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <strong>Modelo Predictivo Académico</strong><br/>
+        <em>OGE — UNASAM</em>
+      </td>
+      <td valign="middle">
+        Modelo de IA que predice semestralmente cursos con mayor probabilidad de desaprobación, junto con la optimización del sistema institucional.
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/IA_Predictiva-0F172A?style=flat-square" alt="IA Predictiva" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=F43F5E" alt="Laravel" />
+        <img src="https://img.shields.io/badge/SQL_Server-0F172A?style=flat-square" alt="SQL Server" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://brayanrubina.vercel.app" target="_blank">Ver</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle">
+        <strong>Sistema Empresarial</strong><br/>
+        <em>ICYA</em>
+      </td>
+      <td valign="middle">
+        Centralización operativa desde cero sobre una base de datos normalizada que elimina registros duplicados y simplifica el trabajo diario.
+      </td>
+      <td valign="middle">
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=F43F5E" alt="Laravel" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://brayanrubina.vercel.app" target="_blank">Ver</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <br/>
 

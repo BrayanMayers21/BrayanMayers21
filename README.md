@@ -1,162 +1,137 @@
-<!-- BANNER SUPERIOR -->
+<!-- HERO BANNER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1528,100:0B4F8A&height=210&section=header&text=Brayan%20Jefferson%20Rubina%20Leiva&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Arquitectura%20de%20Datos%20%7C%20IA%20aplicada&descSize=18&descAlignY=64&animation=fadeIn" alt="Banner Brayan Rubina" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:090D16,55:0F2942,100:0D9488&height=175&section=header&text=Brayan%20Rubina%20Leiva&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=Ingeniero%20de%20Sistemas%20e%20Inform%C3%A1tica%20%E2%80%A2%20Full%20Stack%20Developer&descSize=16&descAlignY=67&animation=fadeIn" alt="Brayan Rubina Leiva" />
 </div>
 
-<br/>
+<!-- SUBTÍTULO DINÁMICO -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=760&lines=Full+Stack+Developer+%E2%80%A2+Laravel+%C2%B7+Java+%C2%B7+Angular+%C2%B7+React;Arquitectura+de+Bases+de+Datos+Normalizadas+%E2%80%A2+MySQL+%26+SQL+Server;Sistemas+Web+en+Producci%C3%B3n+%C2%B7+Reingenier%C3%ADa+%C2%B7+IA+Aplicada;Construyendo+software+de+extremo+a+extremo+desde+Per%C3%BA" alt="Especialidades" />
+</div>
 
-<!-- BOTONES PRINCIPALES Y MÉTRICAS -->
+<!-- ACCIONES PRINCIPALES -->
 <div align="center">
   <a href="https://brayanrubina.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/PORTAFOLIO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+    <img src="https://img.shields.io/badge/PORTAFOLIO-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/brayan-rubina-leiva-0a3a832a4" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:brayanrubinaleiva76@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
-
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas%20al%20perfil&color=0A66C2&style=flat-square" alt="Visitas al perfil" />
-  <img src="https://img.shields.io/badge/Lima-Per%C3%BA-1E293B?style=flat-square&logo=googlemaps&logoColor=white&labelColor=475569" alt="Ubicación" />
-  <img src="https://img.shields.io/badge/Experiencia-%2B3%20a%C3%B1os-0A66C2?style=flat-square&labelColor=475569" alt="Experiencia" />
-  <img src="https://img.shields.io/badge/Especializaciones-%2B1%2C000%20h-1E293B?style=flat-square&labelColor=475569" alt="Especializaciones" />
-</div>
-
-<br/>
-
-## Sobre mí
-
-**Ingeniero de Sistemas e Informática titulado** por la [UNASAM](https://www.unasam.edu.pe/), con **más de 3 años** construyendo sistemas web de extremo a extremo para el **sector público, educación superior y empresa privada** en el Perú.
-
-Recientemente desarrollé íntegramente el **Sistema de Gestión de Indicadores y Evidencias de las Condiciones Básicas de Calidad (CBC)** de la **UNASAM** —con trazabilidad documental para auditorías y módulo centralizado de MOA— y lideré la **reingeniería del sistema web de la DRTC**, migrando una plataforma heredada hacia una arquitectura moderna en Java y Angular sobre una base de datos normalizada.
-
-No me limito a una sola capa: **modelo bases de datos normalizadas sin redundancia, construyo el backend, diseño interfaces limpias para el uso diario y llevo el sistema a producción**, integrando además modelos predictivos de IA aplicados a la toma de decisiones.
-
-<br/>
-
-## Stack
-
-<div align="center">
-
-**Backend y lenguajes**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,java,ts,js&theme=dark" alt="Backend y lenguajes" />
-
-<br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=angular,react,tailwind,html,css&theme=dark" alt="Frontend" />
-
-<br/>
-
-**Bases de datos**
-
-<img src="https://img.shields.io/badge/MySQL-242938?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/SQL_Server-242938?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
-
-<br/>
-
-**DevOps y herramientas**
-
-<img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vscode,postman&theme=dark" alt="DevOps y herramientas" />
-
-</div>
-
-<br/>
-
-## GitHub en números
-
-<div align="center">
-  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TU_USUARIO&theme=github_dark" alt="Resumen de perfil" />
-  <br/>
-  <img width="47.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TU_USUARIO&theme=github_dark" alt="Lenguajes por repositorio" />
-  <img width="47.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TU_USUARIO&theme=github_dark" alt="Lenguajes por commit" />
-  <br/><br/>
-  <img height="185" src="https://streak-stats.demolab.com?user=TU_USUARIO&theme=github-dark-blue&locale=es&background=0D1117&border=30363D" alt="Racha de contribuciones" />
-  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=TU_USUARIO&theme=github_dark&utcOffset=-5" alt="Horario de commits UTC-5" />
-  <br/><br/>
-  <b>Contribuciones del último año</b>
-  <br/><br/>
-  <img width="96%" src="https://ghchart.rshah.org/2563EB/TU_USUARIO" alt="Calendario de contribuciones" />
-</div>
-
-<br/>
-
-## Proyectos
-
-Sistemas desarrollados en producción y proyectos documentados. Puedes explorar los detalles y capturas en mi portafolio:
-
-| Proyecto | Qué es | Stack | |
-| :--- | :--- | :--- | :--- |
-| **Sistema de Gestión CBC & MOA — UNASAM** | Seguimiento de indicadores estratégicos, auditoría de medios de verificación con trazabilidad documental y módulo centralizado de MOA. | `Laravel` `Angular` `MySQL` | [Ver](https://brayanrubina.vercel.app) |
-| **Plataforma Administrativa — JASS Miraflores** | Sistema web creado desde cero: padrón de socios, control de pagos, emisión de recibos y gestión operativa diaria. | `Laravel` `React` `MySQL` | [Ver](https://brayanrubina.vercel.app) |
-| **Reingeniería Web — DRTC** | Reemplazo integral de una plataforma obsoleta y lenta por una nueva arquitectura con base de datos normalizada e interfaz institucional. | `Java` `Angular` `SQL Server` | [Ver](https://brayanrubina.vercel.app) |
-| **Modelo Predictivo Académico — OGE UNASAM** | Modelo de IA para predecir cursos con mayor probabilidad de desaprobación semestral y optimización del sistema base. | `IA` `Laravel` `SQL Server` | [Ver](https://brayanrubina.vercel.app) |
-| **Sistema Empresarial — ICYA** | Sistema integral desde cero con base de datos normalizada que centraliza operaciones y elimina registros duplicados. | `Laravel` `MySQL` | [Ver](https://brayanrubina.vercel.app) |
-
-<div align="center">
-  <br/>
-  <a href="https://brayanrubina.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/VER%20TODOS%20LOS%20PROYECTOS%20EN%20EL%20PORTAFOLIO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver portafolio completo" />
+  <a href="https://wa.me/51900255394" target="_blank">
+    <img src="https://img.shields.io/badge/WHATSAPP-111827?style=for-the-badge&logo=whatsapp&logoColor=34D399" alt="WhatsApp" />
   </a>
 </div>
 
 <br/>
 
-## Experiencia
+<!-- IMPACTO EN CIFRAS (REEMPLAZA LAS GRÁFICAS ROTAS) -->
+<div align="center">
 
-| Periodo | Dónde | Qué hice |
+| `+3 años` | `6+ sistemas` | `3 sectores` | `+1,000 horas` |
+| :---: | :---: | :---: | :---: |
+| **Experiencia Full Stack**<br/>De la base de datos a producción | **En producción**<br/>Construidos desde cero o migrados | **Público, Educación y Privado**<br/>UNASAM · DRTC · ICYA · JASS | **Especialización**<br/>Calidad, Licenciamiento y Acreditación |
+
+</div>
+
+<br/>
+
+<!-- PERFIL Y ENFOQUE EN DOS COLUMNAS -->
+<table>
+  <tr>
+    <td width="54%" valign="top">
+      <h3>🧭 Perfil Profesional</h3>
+      <p>
+        <strong>Ingeniero de Sistemas e Informática titulado</strong> por la <a href="https://www.unasam.edu.pe/">UNASAM</a>, especializado en el diseño y desarrollo integral de aplicaciones web para instituciones y empresas en el Perú.
+      </p>
+      <p>
+        Mi trabajo abarca el ciclo completo: <strong>analizo el proceso, modelo bases de datos normalizadas sin redundancia, construyo la lógica de negocio y entrego interfaces claras</strong> pensadas para el uso diario.
+      </p>
+      <p>
+        <em>📍 Lima, Perú · Interés activo en docencia y divulgación tecnológica.</em>
+      </p>
+    </td>
+    <td width="46%" valign="top">
+      <h3>⚙️ En qué aporto valor</h3>
+      <ul>
+        <li><strong>Sistemas desde cero:</strong> arquitectura completa en Laravel, Java, Angular y React.</li>
+        <li><strong>Reingeniería web:</strong> modernización de plataformas heredadas y lentas sin perder integridad.</li>
+        <li><strong>Modelado relacional:</strong> normalización, trazabilidad y optimización en MySQL y SQL Server.</li>
+        <li><strong>IA aplicada:</strong> modelos predictivos orientados a la toma de decisiones académicas.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🚀 Sistemas Destacados en Producción
+
+| Proyecto | Reto resuelto e impacto | Tecnologías | Enlace |
+| :--- | :--- | :--- | :---: |
+| **Gestión de Indicadores CBC & MOA**<br/>*UNASAM* | Digitalización integral del seguimiento de Condiciones Básicas de Calidad, trazabilidad documental para auditorías y módulo centralizado de MOA. | `Laravel` `Angular` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
+| **Plataforma Administrativa**<br/>*JASS Miraflores* | Sistema desarrollado desde cero para padrón de socios, control de pagos y emisión de recibos, ordenando la operación y agilizando la atención. | `Laravel` `React` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
+| **Reingeniería de Plataforma Web**<br/>*DRTC* | Sustitución de un sistema obsoleto y lento por una nueva arquitectura con base de datos normalizada sin duplicidad e interfaz institucional. | `Java` `Angular` `SQL Server` | [Portafolio](https://brayanrubina.vercel.app) |
+| **Modelo Predictivo Académico**<br/>*OGE — UNASAM* | Modelo de IA que predice semestralmente cursos con mayor probabilidad de desaprobación, junto con la optimización del sistema institucional. | `IA Predictiva` `Laravel` `SQL Server` | [Portafolio](https://brayanrubina.vercel.app) |
+| **Sistema Empresarial**<br/>*ICYA* | Centralización operativa desde cero sobre una base de datos normalizada que elimina registros duplicados y simplifica el trabajo diario. | `Laravel` `MySQL` | [Portafolio](https://brayanrubina.vercel.app) |
+
+<br/>
+
+## 🛠️ Stack Tecnológico
+
+| Área | Tecnologías y Herramientas |
+| :--- | :--- |
+| **Backend** | ![PHP](https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=818CF8) ![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=for-the-badge&logo=laravel&logoColor=F43F5E) ![Java](https://img.shields.io/badge/Java_/_JSP-0F172A?style=for-the-badge&logo=openjdk&logoColor=F59E0B) |
+| **Frontend** | ![Angular](https://img.shields.io/badge/Angular-0F172A?style=for-the-badge&logo=angular&logoColor=EF4444) ![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8) |
+| **Bases de Datos** | ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8) ![SQL Server](https://img.shields.io/badge/SQL_Server-0F172A?style=for-the-badge) ![Modelado](https://img.shields.io/badge/Normalizaci%C3%B3n_%26_Optimizaci%C3%B3n-0F172A?style=for-the-badge) |
+| **DevOps & Control** | ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8) ![CI/CD](https://img.shields.io/badge/CI_/_CD-0F172A?style=for-the-badge&logo=githubactions&logoColor=14B8A6) |
+| **Analítica & IA** | ![IA Aplicada](https://img.shields.io/badge/Modelos_Predictivos-0F172A?style=for-the-badge) |
+
+<br/>
+
+## 💼 Trayectoria Profesional
+
+| Periodo | Organización | Rol y Contribución Clave |
 | :--- | :--- | :--- |
-| **Jul 2026 — Nov 2026** | **UNASAM** · Huaraz | Desarrollé íntegramente el sistema web de gestión de indicadores y evidencias de las CBC en Laravel y Angular, incorporando trazabilidad de documentos para auditoría y un módulo centralizado de MOA. |
-| **Ago 2025 — Jun 2026** | **ICYA** · Huaraz<br/>*Ingeniería del Concreto y Albañilería* | Construí desde cero un sistema web empresarial con Laravel y una base de datos normalizada que centraliza la información y evita registros duplicados. |
-| **Abr 2025 — Ago 2025** | **OGE — UNASAM** · Huaraz<br/>*Oficina General de Estudios* | Desarrollé un modelo de IA que predice semestralmente los cursos con mayor probabilidad de desaprobación y optimicé el sistema institucional en Laravel y SQL Server. |
-| **Nov 2024 — May 2025** | **JASS Miraflores** · Huaraz | Diseñé y desarrollé desde cero la plataforma administrativa en Laravel y React (socios, control de pagos, emisión de recibos y gestión operativa). |
-| **Jun 2023 — Jul 2024** | **DRTC** · Huaraz<br/>*Dir. Reg. de Transportes y Comunicaciones* | Ejecuté la reingeniería de una plataforma obsoleta hacia Java y Angular, rediseñando la base de datos para eliminar redundancia e implementando una interfaz alineada a la identidad institucional. |
-| **Jul 2021 — Dic 2021** | **Municipalidad de Huari** · Huari | Mantenimiento evolutivo, corrección de errores, optimización de rendimiento y verificación de respaldos del sistema de gestión de archivos en Java (JSP). |
+| **Jul 2026 — Nov 2026** | **UNASAM** · Huaraz | **Desarrollador Full Stack** — Sistema web integral de indicadores y evidencias CBC con trazabilidad de auditoría y módulo MOA (`Laravel` · `Angular`). |
+| **Ago 2025 — Jun 2026** | **ICYA** · Huaraz | **Desarrollador Full Stack** — Sistema empresarial desde cero con modelo relacional normalizado libre de duplicados (`Laravel`). |
+| **Abr 2025 — Ago 2025** | **OGE — UNASAM** · Huaraz | **Desarrollador Full Stack** — Modelo predictivo de IA para riesgo de desaprobación y optimización del sistema institucional (`Laravel` · `SQL Server`). |
+| **Nov 2024 — May 2025** | **JASS Miraflores** · Huaraz | **Desarrollador Full Stack** — Plataforma administrativa desde cero para socios, pagos y recibos (`Laravel` · `React`). |
+| **Jun 2023 — Jul 2024** | **DRTC** · Huaraz | **Desarrollador Full Stack** — Reingeniería completa de plataforma heredada hacia una arquitectura moderna y base de datos normalizada (`Java` · `Angular`). |
+| **Jul 2021 — Dic 2021** | **Municipalidad de Huari** · Huari | **Desarrollador Full Stack** — Mantenimiento, corrección de errores, optimización y verificación de respaldos del sistema de archivos (`Java / JSP`). |
 
 <br/>
 
-## Formación y especializaciones
+## 🎓 Formación y Especializaciones
 
-**Universidad Nacional Santiago Antúnez de Mayolo (UNASAM)** — Ingeniería de Sistemas e Informática, **titulado** *(abril 2026)*.
-
-**+1,000 horas académicas** de especialización en **Licenciamiento Institucional** *(Diplomado, 600 h)*, **Gestión de Calidad** *(200 h)*, **Acreditación Institucional** *(200 h)* y **Nuevo Modelo de Acreditación Universitaria** *(Coneau, 30 h)*, además de talleres de generación de evidencias bajo criterios **ICACIT**.
-
-<div align="center">
-  <br/>
-  <a href="https://www.linkedin.com/in/brayan-rubina-leiva-0a3a832a4" target="_blank">
-    <img src="https://img.shields.io/badge/VER%20FORMACI%C3%93N%20Y%20CREDENCIALES%20EN%20LINKEDIN-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" alt="Ver credenciales" />
-  </a>
-</div>
+* **Título Profesional de Ingeniero de Sistemas e Informática** — Universidad Nacional Santiago Antúnez de Mayolo (UNASAM), *abril 2026*.
+* **Diplomado en Licenciamiento Institucional** *(600 h)* — Grupo Infored Perú S.A.C.S.
+* **Especialización en Gestión de Calidad** *(200 h)* y **Acreditación Institucional** *(200 h)* — Grupo Infored Perú S.A.C.S.
+* **Nuevo Modelo de Acreditación Universitaria** *(30 h, Coneau)* y **Talleres de Evidencias ICACIT** *(OGCU - UNASAM)*.
 
 <br/>
 
 ---
 
-## Hablemos
-
-¿Un puesto, un proyecto de arquitectura web o una consulta técnica? Respondo en **menos de 24 horas** en día laborable.
-
 <div align="center">
+  <h3>¿Tienes un proyecto o una oportunidad en mente?</h3>
+  <p>Abierto a roles Full Stack, arquitectura de bases de datos y consultoría técnica.</p>
   <br/>
   <a href="https://brayanrubina.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/ESCR%C3%8DBEME%20DESDE%20EL%20PORTAFOLIO-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+    <img src="https://img.shields.io/badge/VER%20PORTAFOLIO-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" />
   </a>
   <a href="mailto:brayanrubinaleiva76@gmail.com">
-    <img src="https://img.shields.io/badge/BRAYANRUBINALEIVA76%40GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/BRAYANRUBINALEIVA76%40GMAIL.COM-111827?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
   <a href="https://wa.me/51900255394" target="_blank">
-    <img src="https://img.shields.io/badge/%2B51%20900%20255%20394-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/%2B51%20900%20255%20394-111827?style=for-the-badge&logo=whatsapp&logoColor=34D399" alt="WhatsApp" />
   </a>
 </div>
 
 <br/>
 
-<!-- BANNER INFERIOR -->
+<!-- CIERRE VISUAL -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1528,100:0B4F8A&height=110&section=footer" alt="Footer Brayan Rubina" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0D9488,50:0F2942,100:090D16&height=45&section=footer" alt="Footer" />
 </div>
